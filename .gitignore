@@ -1,0 +1,99 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# Test Results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# EF Core
+Migrations/*.Designer.cs
+
+# Publish
+publish/
+artifacts/
+
+# Azure
+PublishProfiles/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment files
+.env
+.env.*
+
+# Application settings (if they contain secrets)
+appsettings.Development.json
+appsettings.Local.json
+
+# User secrets
+secrets.json
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# DotCover
+*.dotCover
+
+# NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+
+# BenchmarkDotNet
+BenchmarkDotNet.Artifacts/
+
+# Generated files
+Generated/
+*.generated.cs
+
+# Node modules (si tienes frontend)
+node_modules/
+
+# Yarn
+.yarn/
+.pnp.*
+
+# npm
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+
+# SQL Server LocalDB
+*.mdf
+*.ldf
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
